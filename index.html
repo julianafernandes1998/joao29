@@ -152,7 +152,7 @@ const FILM=[
   ["Preparado?",1650,"hush"]
 ];
 /* Músicas: se estes ficheiros estiverem na mesma pasta (GitHub), tocam em vez dos sons gerados. */
-const SONG={hunt:"vida-loka.mp3",final:"cest-la-vie.mp3",revealAt:850};
+const SONG={hunt:"Plutonio%20-%20Vida%20Loka%20(1).mp3",final:"Richie%20Campbell%20(ft.%20Plutonio)%20-%20C'est%20La%20Vie%20(Official%20Video).mp3#t=75.35",revealAt:150};setTimeout(()=>{const go=()=>{if(S2.currentTime<75)S2.currentTime=75.35};S2.addEventListener("playing",go);S2.addEventListener("timeupdate",()=>{if(S2.currentTime<75)go();else if(S2.currentTime>=160.5)S2.pause()});S1.addEventListener("timeupdate",()=>{if(S1.currentTime>=143.9)S1.currentTime=0})},0);
 const S1=new Audio(),S2=new Audio();let songMode=false;
 S1.loop=true;S1.preload="auto";S2.preload="auto";
 try{fetch(SONG.hunt,{method:"HEAD"}).then(r=>{if(r.ok){songMode=true;S1.src=SONG.hunt;S2.src=SONG.final}}).catch(()=>{})}catch(e){}
